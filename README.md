@@ -43,6 +43,15 @@ Gambar di bawah adalah **desain layar**, bukan tangkapan layar produksi. Seluruh
 | --- | --- | --- | --- |
 | <img src="docs/desain/png/V01-beranda-pelanggan.png" width="190"> | <img src="docs/desain/png/V02-detail-lapak.png" width="190"> | <img src="docs/desain/png/V04-pemilik-lapak-lagi-buka.png" width="190"> | <img src="docs/desain/png/V18-admin-dilaporkan.png" width="190"> |
 
+## Prototipe interaktif (redesain v2)
+
+**[Buka prototipe](https://claude.ai/artifact/Gd4LHLw3mUpcBCqrLFNDCH)**. Bisa dibuka tanpa akun Claude, dan paling pas dibuka di HP.
+
+Ini prototipe klik untuk desain berikutnya: tema baru, booking barbershop, Kasir dan Stok untuk lapak makanan, teks berjalan, dan daftar lapak 5 langkah. Ini **prototipe desain, bukan aplikasi yang berjalan**. Semua nama lapak, rating, ulasan, dan harga adalah data contoh, dan tidak ada yang tersimpan ke server.
+
+- Tombol **Keadaan** (kanan atas di HP, panel samping di laptop) mengganti peran (tamu, pelanggan, pemilik), kategori lapak, dan keadaan layar (memuat, kosong, gagal, offline).
+- Sekitar 98 layar dan 46 lembar bawah, dirancang bersama asisten AI (Claude) dan diuji otomatis dengan Playwright.
+
 ## Cara kerja produk
 
 Dokumen yang dihasilkan selama proyek, semuanya ada di repo:
@@ -90,7 +99,7 @@ Database dibuat dengan menjalankan migrasi di `supabase/migrations` berurutan (l
 
 - Belum ada pengguna nyata dan belum ada metrik; ukuran keberhasilan (lapak aktif mingguan, retensi pemilik, akun yang mengikuti) sudah didefinisikan di PRD tetapi target angkanya belum diisi.
 - Kebijakan Privasi dan S&K masih draf.
-- Ide lanjutan (rating, halaman link lapak, add-on per kategori, langganan, affiliate) masih tahap validasi, belum dibangun.
+- Ide lanjutan (rating, halaman link lapak, add-on per kategori, langganan, affiliate) masih tahap validasi, belum dibangun. Sebagian sudah dirancang di prototipe interaktif di atas, tetapi belum dibangun di aplikasi.
 
 ## Lisensi
 
